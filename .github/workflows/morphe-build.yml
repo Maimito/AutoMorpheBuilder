@@ -11,9 +11,9 @@ on:
       apps:
         description: "Build only these apps (names or package ids, comma-separated). Empty = all"
         type: string
-        default: ""
+        default: "youtube, ytmusic"
   schedule:
-    - cron: "15 5 * * *" # daily at 05:15 UTC
+    - cron: "0 23 * * 6" # weekly on Sunday 06:00 WIB
 
 # Belt-and-braces guard: the `on:` block above does not include
 # `pull_request`, but if someone adds it later the explicit `if` makes

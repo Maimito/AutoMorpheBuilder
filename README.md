@@ -16,6 +16,9 @@ Forking for personal use is encouraged. To add or remove an app, edit `config.js
 
 [Optional Telegram notifications](docs/release-process.md#optional-telegram-notifications) can send one run overview with previews or follow it with the full app-specific release changelogs.
 
+<details>
+  <summary>Click here for more description</summary>
+
 ## Browser configuration UI
 
 **[Open AutoMorpheBuilder UI](https://nxn94.github.io/AutoMorpheBuilder-UI/)** to load, edit and validate `config.json` and `patches.json` in your browser. Download the edited files and commit them to your fork; the UI does not automatically save changes back to GitHub or run builds. Signing secrets belong in GitHub Actions, not in the UI or either JSON file. See [SETUP.md](SETUP.md) for the full setup.
@@ -126,6 +129,8 @@ For the full catalogue of symptoms, causes, and fixes see [`docs/troubleshooting
 - [`SECURITY.md`](SECURITY.md) — vulnerability disclosure policy and how to report a private issue.
 
 ---
+
+</details>
 
 ## License
 
